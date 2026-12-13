@@ -9,7 +9,7 @@
 const works = [
   { title:"Nissan",     thumb:"LINKS/WORKS/Thumbnails/NISSAN.png", src:"LINKS/WORKS/NISSAN.MP4", size:"wide", a:"#2d6a1f", b:"#0c2a08" },
   { title:"Night Sky",    thumb:"WORKS/THUMPNAILS/THUMP-KineticTypography.png", src:"WORKS/KINETIC TYPOGRAPHY.mp4", size:"",     a:"#3b2a4a", b:"#0b0b16" },
-  { title:"Factory",      thumb:"", src:"", size:"",     a:"#6b5a44", b:"#1d1812" },
+  { title:"Factory",      thumb:"WORKS/THUMPNAILS/THUMP-Velora.png", src:"WORKS/VELORA.mp4", size:"",     a:"#6b5a44", b:"#1d1812" },
   { title:"Mahindra",   thumb:"LINKS/WORKS/Thumbnails/Mahindra.png", src:"LINKS/WORKS/Mahindra.MP4", size:"tall", a:"#555",    b:"#222"    },
   { title:"Cityscape",    thumb:"", src:"", size:"",     a:"#1f2f4a", b:"#0a1020" },
   { title:"Cup",          thumb:"", src:"", size:"",     a:"#c9ced6", b:"#3a3d44" },
